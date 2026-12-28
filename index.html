@@ -15,9 +15,20 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main class="file-card">
+<main class="file-card" id="top">
 
   <div class="cv-topline" aria-hidden="true"></div>
+
+  <nav class="cv-nav" aria-label="Sections">
+    <a href="#projects">Projects</a>
+    <a href="#career">Career</a>
+    <a href="#practice">Practice</a>
+    <a href="#talks">Talks</a>
+    <a href="#writing">Writing</a>
+    <a href="#reading">Reading</a>
+    <a href="#background">Background</a>
+    <a href="#research">Research</a>
+  </nav>
 
   <div class="cv-hero">
     <div class="cv-hero-copy">
@@ -43,7 +54,7 @@
   </div>
 
   <div class="cv-section">
-    <section class="file-group">
+    <section class="file-group" id="projects">
       <hgroup class="file-group-head">
         <p class="file-group-label">01 / Projects</p>
         <h2 class="file-group-heading">Selected projects</h2>
@@ -139,7 +150,7 @@
   </div>
 
   <div class="cv-section">
-    <section class="file-group">
+    <section class="file-group" id="career">
       <hgroup class="file-group-head">
         <p class="file-group-label">02 / Career</p>
         <h2 class="file-group-heading">Experience by role</h2>
@@ -194,7 +205,7 @@
   </div>
 
   <div class="cv-section">
-    <section class="file-group">
+    <section class="file-group" id="practice">
       <hgroup class="file-group-head">
         <p class="file-group-label">03 / Practice</p>
         <h2 class="file-group-heading">Circular construction</h2>
@@ -232,7 +243,7 @@
   </div>
 
   <div class="cv-section">
-    <section class="file-group">
+    <section class="file-group" id="talks">
       <hgroup class="file-group-head">
         <p class="file-group-label">04 / Talks</p>
         <h2 class="file-group-heading">Talks</h2>
@@ -258,9 +269,29 @@
   </div>
 
   <div class="cv-section">
-    <section class="file-group">
+    <section class="file-group" id="writing">
       <hgroup class="file-group-head">
-        <p class="file-group-label">05 / Reading list</p>
+        <p class="file-group-label">05 / Writing</p>
+        <h2 class="file-group-heading">Writing</h2>
+      </hgroup>
+      <ol class="cv-timeline">
+        <li class="cv-role">
+          <p class="cv-date">Dec 2026</p>
+          <div>
+            <h4>The EU Circular Economy Act: what it does, step by step</h4>
+            <p class="cv-org">Policy review · European Commission proposal of 15 December 2026</p>
+            <p class="cv-role-detail">A step by step review of the proposal, and what the new pre-demolition audit duty would mean for construction in Ireland.</p>
+            <div class="cv-sources"><a class="file-link" href="writing/circular-economy-act.html">Read the review<span aria-hidden="true"> →</span></a></div>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </div>
+
+  <div class="cv-section">
+    <section class="file-group" id="reading">
+      <hgroup class="file-group-head">
+        <p class="file-group-label">06 / Reading list</p>
         <h2 class="file-group-heading">What I’m reading</h2>
       </hgroup>
       <p class="file-p">Papers, open data and tools on AI and building energy use that are worth keeping. I add to it as I find things, and every entry links to the original.</p>
@@ -377,9 +408,9 @@
   </div>
 
   <div class="cv-section cv-end">
-    <section class="file-group">
+    <section class="file-group" id="background">
       <hgroup class="file-group-head">
-        <p class="file-group-label">06 / Background</p>
+        <p class="file-group-label">07 / Background</p>
         <h2 class="file-group-heading">Education</h2>
       </hgroup>
       <div class="file-rows">
@@ -390,9 +421,9 @@
       </div>
     </section>
 
-    <section class="file-group">
+    <section class="file-group" id="research">
       <hgroup class="file-group-head">
-        <p class="file-group-label">07 / Research</p>
+        <p class="file-group-label">08 / Research</p>
         <h2 class="file-group-heading">What I’m exploring</h2>
       </hgroup>
       <p class="file-p">Energy efficiency, the circular economy, and how organisations adopt and govern AI in energy and education.</p>
@@ -400,7 +431,7 @@
     </section>
   </div>
 
-  <footer class="file-closing">Reading list checked 28 December 2026. Photographs credited with each image.</footer>
+  <footer class="file-closing">Reading list checked 28 December 2026. Photographs credited with each image.<br><a class="file-link" href="#top">Back to top<span aria-hidden="true"> ↑</span></a></footer>
 
 </main>
 </body>
