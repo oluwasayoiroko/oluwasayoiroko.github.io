@@ -234,3 +234,28 @@ body { background: var(--ds-page); }
 .cv-article th,.cv-article td{border-bottom:1px solid var(--ds-hairline);padding:8px 10px;text-align:left;vertical-align:top;line-height:1.45;}
 .cv-article th{font-weight:600;}
 @media (max-width:699px){.cv-article h2{font-size:20px;margin-top:28px;}.cv-article p,.cv-article li{font-size:15px;}}
+
+/* Contact page */
+.contact-page{max-width:62ch;}
+.contact-form{display:flex;flex-direction:column;gap:18px;margin:26px 0 0;max-width:520px;}
+.contact-field{display:flex;flex-direction:column;gap:6px;}
+.contact-field label{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--ds-ink-2);line-height:1.4;}
+.contact-field input,.contact-field textarea{width:100%;font:inherit;font-size:15px;line-height:1.5;color:var(--ds-ink);background:#fff;border:1px solid rgba(77,53,51,.18);border-radius:10px;padding:11px 13px;}
+.contact-field textarea{min-height:150px;resize:vertical;}
+.contact-field input:focus-visible,.contact-field textarea:focus-visible{outline:2px solid var(--ds-teal);outline-offset:2px;}
+.contact-submit{align-self:flex-start;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 24px;font:inherit;font-size:14px;font-weight:600;color:var(--ds-page);background:var(--ds-ink);border:0;border-radius:999px;cursor:pointer;}
+.contact-submit:hover{background:#3d2a28;}
+.contact-submit:focus-visible{outline:2px solid var(--ds-teal);outline-offset:3px;}
+.contact-submit:disabled{opacity:.6;cursor:progress;}
+.contact-status{margin:0;font-size:14px;line-height:1.5;color:var(--ds-ink-2);}
+.contact-status:empty{display:none;}
+.contact-status[data-state="ok"]{color:#2f6b5c;}
+.contact-status[data-state="error"]{color:#a3402f;}
+.contact-note{margin:18px 0 0;font-size:12px;line-height:1.55;color:var(--ds-ink-2);}
+.contact-honeypot{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;pointer-events:none;}
+.cv-article h3{font-family:'Source Serif 4',Georgia,serif;font-weight:500;font-size:19px;line-height:1.3;letter-spacing:-.01em;margin:28px 0 8px;}
+@media (max-width:699px){.cv-article h3{font-size:17px;margin-top:24px;}}
+
+.cv-article figure{margin:24px 0 28px;}
+.cv-article figure img{display:block;width:100%;height:auto;border-radius:13px;}
+.cv-article figcaption{padding:8px 2px 0;color:var(--ds-ink-2);font-size:11px;line-height:1.45;}

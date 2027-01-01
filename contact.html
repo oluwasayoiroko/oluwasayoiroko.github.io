@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Contact · Oluwasayo Iroko</title>
+<meta name="description" content="Send Oluwasayo Iroko a message about research, teaching, speaking, or anything on energy, construction and AI.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Contact · Oluwasayo Iroko">
+<meta property="og:description" content="Send a message about research, teaching, speaking, or anything on energy, construction and AI.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-serif-4-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="file-card" id="top">
+
+  <div class="cv-topline" aria-hidden="true"></div>
+
+  <nav class="cv-nav" aria-label="Sections">
+    <a href="index.html">&larr; Oluwasayo Iroko</a>
+    <a href="index.html#projects">Projects</a>
+    <a href="index.html#career">Career</a>
+    <a href="index.html#writing">Writing</a>
+    <a href="index.html#reading">Reading</a>
+    <a href="https://github.com/oluwasayoiroko" target="_blank" rel="noreferrer">GitHub<span aria-hidden="true"> &#8599;</span></a>
+  </nav>
+
+  <article class="cv-article contact-page">
+    <p class="file-group-label">Contact</p>
+    <h1>Get in Touch</h1>
+
+    <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="112f0839-bfcd-47e4-936e-e897a15fde7f">
+      <input type="hidden" name="subject" value="Message from oluwasayoiroko.github.io">
+      <input type="hidden" name="from_name" value="oluwasayoiroko.github.io">
+      <input type="checkbox" name="botcheck" class="contact-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+      <div class="contact-field">
+        <label for="contact-name">Name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+      </div>
+      <div class="contact-field">
+        <label for="contact-email">Email</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+      </div>
+      <div class="contact-field">
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="7" required></textarea>
+      </div>
+
+      <button class="contact-submit" type="submit">Send Message</button>
+      <p class="contact-status" id="contact-status" role="status" aria-live="polite"></p>
+    </form>
+
+    <p class="contact-note">Your name and email are only used to reply to you.</p>
+  </article>
+
+  <footer class="file-closing">
+    <a class="file-link" href="index.html">&larr; Back to the CV</a>
+  </footer>
+
+</main>
+<script>
+(function () {
+  var form = document.getElementById('contact-form');
+  if (!form || !window.fetch || !window.FormData) return;
+  var status = document.getElementById('contact-status');
+  var button = form.querySelector('button[type="submit"]');
+  form.addEventListener('submit', function (event) {
+    event.preventDefault();
+    button.disabled = true;
+    status.dataset.state = 'sending';
+    status.textContent = 'Sending your message...';
+    fetch('https://api.web3forms.com/submit', {
+      method: 'POST',
+      headers: { 'Accept': 'application/json' },
+      body: new FormData(form)
+    }).then(function (response) {
+      return response.json();
+    }).then(function (data) {
+      if (!data.success) throw new Error(data.message || 'failed');
+      form.hidden = true;
+      status.dataset.state = 'ok';
+      status.textContent = 'Thank you, your message is sent. I will reply to the email you gave.';
+    }).catch(function () {
+      button.disabled = false;
+      status.dataset.state = 'error';
+      status.textContent = 'The message did not send. Please try again in a moment.';
+    });
+  });
+})();
+</script>
+</body>
+</html>
